@@ -1,6 +1,6 @@
 ### Hi, I'm Gautam
 
-GenAI engineer in Vilnius. I take AI products from proof of concept to production.
+Generative AI engineer in Vilnius. I take AI agents and RAG systems from proof of concept to production.
 
 | Project | What it does |
 | --- | --- |
